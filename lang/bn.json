@@ -1,0 +1,12 @@
+{
+    "Demo Page": "ডেমো পেজ",
+    "My Website": "আমার ওয়েবসাইট",
+    "Welcome to our website": "আমাদের ওয়েবসাইটে স্বাগতম",
+    "This is a demo page for Laravel multilingual translation.": "এটি Laravel বহুভাষিক অনুবাদের একটি ডেমো পেজ।",
+    "Home": "হোম",
+    "Welcome to the home page.": "হোম পেজে স্বাগতম।",
+    "About Us": "আমাদের সম্পর্কে",
+    "Learn more about our company.": "আমাদের কোম্পানি সম্পর্কে আরও জানুন।",
+    "Contact Us": "যোগাযোগ করুন",
+    "Feel free to contact us anytime.": "যেকোনো সময় আমাদের সাথে যোগাযোগ করুন।"
+}
